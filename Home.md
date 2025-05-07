@@ -15,3 +15,7 @@ As I already have a port of Pyjamarama in C#, I though this would be a good plac
 This uses a snapshot of the original binary and converts the bytes into bitmaps and data used by the C#. The aim is to eventually transfer these to more modern formats (PNG, JSON) and have classes that replace the decoding ones for the more modern formats. With this in mind every project and object needs to take this plug-in mentality and allow an easy to swap out abstraction.
 
 ![The start of a working game](https://www.luny.co.uk/images/zxsim_pyj002.png)
+
+As the game grows the idea is to expand the output and use more of the modern abilities changing something that is a direct simulation to a modern port with improve visuals and gameplay.
+
+![The start of a working game](https://www.luny.co.uk/images/zxsim_pyj003.png)
